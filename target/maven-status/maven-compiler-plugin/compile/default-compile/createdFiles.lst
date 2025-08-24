@@ -1,0 +1,8 @@
+com\cspc\messaging\MessagingApplication.class
+com\cspc\messaging\MessagingGUI$1.class
+com\cspc\messaging\MessagingGUI$LoginActionListener.class
+com\cspc\messaging\MessagingGUI.class
+com\cspc\messaging\XMLMessageProcessor.class
+com\cspc\messaging\Message.class
+com\cspc\messaging\MessagingGUI$SendActionListener.class
+com\cspc\messaging\MessageService.class
